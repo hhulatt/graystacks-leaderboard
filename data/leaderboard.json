@@ -15,16 +15,16 @@
     20
   ],
   "boardSize": 25,
-  "totalWagered": 14778.11,
+  "totalWagered": 14812.41,
   "playerCount": 28,
-  "cacheUpdatedAt": "2026-12-30 05:54:45",
-  "updatedAt": "2026-12-30T05:58:37.957Z",
+  "cacheUpdatedAt": "2026-12-31 03:15:17",
+  "updatedAt": "2026-12-31T03:19:06.409Z",
   "entries": [
     {
       "rank": 1,
       "masked": "li******ks",
       "hash": "6a518aa5ea9ed516",
-      "wagered": 8126.62,
+      "wagered": 8126.65,
       "prize": 100
     },
     {
@@ -38,14 +38,14 @@
       "rank": 3,
       "masked": "An*****y9",
       "hash": "9ace911ba808af54",
-      "wagered": 1752.79,
+      "wagered": 1752.84,
       "prize": 40
     },
     {
       "rank": 4,
       "masked": "Gr***al",
       "hash": "e8af6f920c92c333",
-      "wagered": 380.58,
+      "wagered": 380.69,
       "prize": 30
     },
     {
@@ -59,14 +59,14 @@
       "rank": 6,
       "masked": "ji****30",
       "hash": "f8163f7cda336ca2",
-      "wagered": 105.41,
+      "wagered": 111.94,
       "prize": 0
     },
     {
       "rank": 7,
       "masked": "en*****za",
       "hash": "4392f973d4bd7c1a",
-      "wagered": 83.19,
+      "wagered": 91.88,
       "prize": 0
     },
     {
@@ -92,30 +92,30 @@
     },
     {
       "rank": 11,
+      "masked": "st*****st",
+      "hash": "3a25160322f7f469",
+      "wagered": 24.23,
+      "prize": 0
+    },
+    {
+      "rank": 12,
       "masked": "he**iy",
       "hash": "058f1cd0e9cdf8a5",
       "wagered": 23.38,
       "prize": 0
     },
     {
-      "rank": 12,
+      "rank": 13,
       "masked": "zo***14",
       "hash": "787be8351cd6d5cc",
-      "wagered": 16.2,
-      "prize": 0
-    },
-    {
-      "rank": 13,
-      "masked": "st*******69",
-      "hash": "e5af23b1b3389110",
-      "wagered": 11.93,
+      "wagered": 22.27,
       "prize": 0
     },
     {
       "rank": 14,
-      "masked": "st*****st",
-      "hash": "3a25160322f7f469",
-      "wagered": 11.43,
+      "masked": "st*******69",
+      "hash": "e5af23b1b3389110",
+      "wagered": 11.93,
       "prize": 0
     },
     {
